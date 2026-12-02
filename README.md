@@ -7,5 +7,4 @@ Relatórios técnicos e documentação das máquinas e laboratórios concluídos
 | # | Máquina | Sistema | Protocolo / Vetor | Relatório |
 | :--- | :--- | :--- | :--- | :--- |
 | 01 | Meow (Miau) | Linux | Telnet (Autenticação sem senha) | [Ver Writeup](./01-meow/README.md) |
-
 | 02 | Fawn (Fulvo) | Unix/Linux | FTP (Login anônimo) | [Ver Writeup](./02-fawn/README.md) |
