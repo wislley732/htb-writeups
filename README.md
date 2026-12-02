@@ -10,3 +10,4 @@ Relatórios técnicos e documentação das máquinas e laboratórios concluídos
 | 02 | Fawn (Fulvo) | Unix/Linux | FTP (Login anônimo) | [Ver Writeup](./02-fawn/README.md) |
 | 03 | Dancing | Windows | SMB (Compartilhamento sem senha) | [Ver Writeup](./03-dancing/README.md) |
 | 04 | Redeemer | Linux | Redis (Acesso sem autenticação) | [Ver Writeup](./04-redeemer/README.md) |
+| 05 | Appointment | Linux | SQL Injection (Bypass de Login) | [Ver Writeup](./05-appointment/README.md) |
