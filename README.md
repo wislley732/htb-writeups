@@ -11,3 +11,4 @@ Relatórios técnicos e documentação das máquinas e laboratórios concluídos
 | 03 | Dancing | Windows | SMB (Compartilhamento sem senha) | [Ver Writeup](./03-dancing/README.md) |
 | 04 | Redeemer | Linux | Redis (Acesso sem autenticação) | [Ver Writeup](./04-redeemer/README.md) |
 | 05 | Appointment | Linux | SQL Injection (Bypass de Login) | [Ver Writeup](./05-appointment/README.md) |
+| 06 | Sequel | Linux | Acesso MySQL/MariaDB sem Senha (`root`) | [Ver Writeup](./06-sequel/README.md) |
