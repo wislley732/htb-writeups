@@ -8,3 +8,4 @@ Relatórios técnicos e documentação das máquinas e laboratórios concluídos
 | :--- | :--- | :--- | :--- | :--- |
 | 01 | Meow (Miau) | Linux | Telnet (Autenticação sem senha) | [Ver Writeup](./01-meow/README.md) |
 | 02 | Fawn (Fulvo) | Unix/Linux | FTP (Login anônimo) | [Ver Writeup](./02-fawn/README.md) |
+| 03 | Dancing | Windows | SMB (Compartilhamento sem senha) | [Ver Writeup](./03-dancing/README.md) |
