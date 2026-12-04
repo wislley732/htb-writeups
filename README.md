@@ -12,3 +12,4 @@ Relatórios técnicos e documentação das máquinas e laboratórios concluídos
 | 04 | Redeemer | Linux | Redis (Acesso sem autenticação) | [Ver Writeup](./04-redeemer/README.md) |
 | 05 | Appointment | Linux | SQL Injection (Bypass de Login) | [Ver Writeup](./05-appointment/README.md) |
 | 06 | Sequel | Linux | Acesso MySQL/MariaDB sem Senha (`root`) | [Ver Writeup](./06-sequel/README.md) |
+| 07 | Crocodile | Linux | FTP Anônimo + Enumeração Web (`login.php`) | [Ver Writeup](./07-crocodile/README.md) |
