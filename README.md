@@ -1,0 +1,9 @@
+| # | Máquina | Sistema | Protocolo / Vetor | Relatório |
+| :--- | :--- | :--- | :--- | :--- |
+| 01 | Meow (Miau) | Linux | Telnet (Autenticação sem senha) | [Ver Writeup](./01-meow/README.md) |
+| 02 | Fawn (Fulvo) | Unix/Linux | FTP (Login anônimo) | [Ver Writeup](./02-fawn/README.md) |
+| 03 | Dancing | Windows | SMB (Compartilhamento sem senha) | [Ver Writeup](./03-dancing/README.md) |
+| 04 | Redeemer | Linux | Redis (Acesso sem autenticação) | [Ver Writeup](./04-redeemer/README.md) |
+| 05 | Appointment | Linux | SQL Injection (Bypass de Login) | [Ver Writeup](./05-appointment/README.md) |
+| 06 | Sequel | Linux | Acesso MySQL/MariaDB sem Senha (`root`) | [Ver Writeup](./06-sequel/README.md) |
+| 07 | Crocodile | Linux | FTP Anônimo + Enumeração Web (`login.php`) | [Ver Writeup](./07-crocodile/README.md) |
