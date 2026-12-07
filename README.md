@@ -7,3 +7,6 @@
 | 05 | Appointment | Linux | SQL Injection (Bypass de Login) | [Ver Writeup](./05-appointment/README.md) |
 | 06 | Sequel | Linux | Acesso MySQL/MariaDB sem Senha (`root`) | [Ver Writeup](./06-sequel/README.md) |
 | 07 | Crocodile | Linux | FTP Anônimo + Enumeração Web (`login.php`) | [Ver Writeup](./07-crocodile/README.md) |
+| 08 | Responder | Windows | SMB + Autenticação NTLM / Relay | [Ver Writeup](./08-responder/README.md) |
+| 09 | Three | Linux | Enumeração Web (`S3`/Bucket) + RCE (`PHP`) | [Ver Writeup](./09-three/README.md) |
+| 10 | Vaccine | Linux | FTP Anônimo + SQL Injection (`PostgreSQL`) | [Ver Writeup](./10-vaccine/README.md) |
